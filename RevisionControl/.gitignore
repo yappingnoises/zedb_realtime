@@ -1,0 +1,11 @@
+.Xil/
+*.jou
+*.log
+vivado*.backup.*
+Top.cache/
+Top.gen/
+Top.hw/
+Top.ip_user_files/
+Top.runs/
+Top.sim/
+Top.srcs/

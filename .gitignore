@@ -1,0 +1,38 @@
+# Vivado generated outputs
+.Xil/
+*.xpr
+*.srcs/
+*.runs/
+*.cache/
+*.hw/
+*.sim/
+*.gen/
+*.ip_user_files/
+*.jou
+*.log
+*.str
+*.wdb
+*.wcfg
+*.pb
+*.rpx
+*.dcp
+*.bit
+*.bin
+*.ltx
+*.hwdef
+*.rpt
+*.xpr.tcl
+vivado*.backup.*
+vga_lcd
+
+# Build outputs
+build/
+
+# Local tool state
+.vivado-ai/
+clockInfo.txt
+.xsim_soc/
+firmware/*.elf
+firmware/*.bin
+__pycache__/
+*.pyc
